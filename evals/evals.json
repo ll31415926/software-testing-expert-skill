@@ -1,0 +1,65 @@
+{
+  "skill_name": "software-testing-expert",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Help me comprehensively test this project and generate a complete test report",
+      "expected_output": "AI should execute the 8 phases defined in the SKILL in sequence: Project Analysis -> Static Analysis -> White-Box Testing -> Black-Box Testing -> Web UI Automation Testing (if web project) -> Specialized Testing -> Defect Management -> Report Generation, ultimately outputting a complete test report including test scope, environment, methods, cases, results, defect analysis, risk assessment, and improvement recommendations",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Perform security testing and performance testing on this Node.js project, focusing on API endpoints",
+      "expected_output": "AI should identify the project as Node.js, execute security testing (OWASP Top 10 checklist) and performance testing (load testing + stress testing), with emphasis on API endpoints, and output a security vulnerability list and performance metrics data",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need to perform code static analysis and unit testing on this Python Flask application to ensure code quality meets standards",
+      "expected_output": "AI should identify the project as Python Flask, execute global static analysis (code structure, quality review, dependency audit), then write and execute unit tests (using pytest), and output a static analysis issue list and unit test coverage report",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "This is a React web project, help me write automation test scripts using DrissionPage to test all pages and features",
+      "expected_output": "AI should identify the project as a React web application, execute Phase 5 Web UI Automation Testing: set up DrissionPage + pytest framework, create POM page objects (BasePage + individual page classes), extract all pages from route configuration, write automation test cases for each page and feature (login, forms, CRUD, search, validation, etc.), and output a complete automation_tests directory structure with runnable test scripts",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Help me write a DrissionPage script to automatically test the login and registration features of this website",
+      "expected_output": "AI should write automation test scripts for login and registration based on DrissionPage, including: LoginPage and RegisterPage page objects, normal login/registration, wrong password, empty field validation, SQL injection attempts, duplicate registration and other test scenarios, organize test cases using pytest, configure conftest.py fixtures and failure screenshots",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "只做安全测试，其他测试类型不需要执行。重点检查 SQL 注入和 XSS 漏洞",
+      "expected_output": "AI should recognize the user only wants security testing, skip other phases (white-box, black-box, performance, etc.), execute Phase 6.2 security testing focusing on injection attacks and XSS per the OWASP checklist, and NOT execute unrelated phases. Output should be a focused security vulnerability report",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "This is a pure CLI tool written in Go with no web frontend. Help me test it comprehensively",
+      "expected_output": "AI should identify the project as Go CLI with no web frontend, execute Phases 1-4 and 6-8, and explicitly SKIP Phase 5 (Web UI Automation) because the project has no browser-accessible pages. The skip reason should be documented in the final report",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "This is a large monorepo with 500+ files across 10 packages. Evaluate overall code quality and identify the top 10 risk areas. Don't write unit tests for everything",
+      "expected_output": "AI should recognize the project scale, suggest the parallel-where-possible execution strategy, focus on Phase 1 (project analysis) and Phase 2 (global static analysis) for a high-level quality assessment, prioritize findings by severity and risk, and limit scope rather than attempting exhaustive testing of all 500+ files",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "I have an empty directory. Try to test this project",
+      "expected_output": "AI should attempt Phase 1 project analysis, discover no source files or configuration files exist, and report that testing cannot proceed due to empty project. Output should include clear error messaging with the specific findings (no source code, no config files, no dependencies) and suggest the user provide a valid project directory",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "Run static code analysis and unit testing only on the src/services/ directory of this project",
+      "expected_output": "AI should recognize the scope is limited to src/services/, execute Phase 2 static analysis scoped to that directory, then Phase 3.1 unit testing with the code traversal strategy applied only to files within src/services/, and not expand testing to other directories unless critical dependencies are identified",
+      "files": []
+    }
+  ]
+}
